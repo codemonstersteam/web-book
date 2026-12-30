@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Максим Морев — рациональная разработка с ИИ. Научный подход, математическая корректность программ, экономия ресурсов на каждом этапе. Агенты, харнес и инструменты контроля качества.">
+        <meta name="description" content="Максим Морев — автор CodeMonsters.team. От рекламы и фотографии до банковских продуктов, ИИ-агентов и KOSYA.">
       
       
       
@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -29,10 +29,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -47,7 +47,7 @@
     
       <link rel="stylesheet" href="../stylesheets/crt.css">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
   
@@ -481,7 +481,7 @@
   <a href="#now" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Над чем работаю сейчас
+        Интересный факт
       
     </span>
   </a>
@@ -531,53 +531,24 @@
 <p><img class="author-photo" src="/Максим-Морев-на-стиле.jpg" alt="Максим Морев — автор проекта CodeMonsters.team"></p>
 <div class="author-intro">
 <h3 id="_2">Максим Морев</h3>
-<p><code>CodeMonsters.team</code> · автор проекта</p>
+<p><strong>AI-Driven Directly Responsible Individual</strong></p>
 <blockquote>
-<p>Рациональная разработка с ИИ. Научный подход, а не вдохновение. Меньше кода, меньше тестов — только то, что нужно.</p>
+<p>С 2002 года играю с Linux. Пока ничья.</p>
 </blockquote>
 </div>
 </div>
-<p>Я строю разработку как <strong>инженерную дисциплину</strong>, а не как ремесло. Опираюсь на научный фундамент — работы Вирта, Дейкстры, Миллса: программа должна быть <a href="https://codemonsters.team/blog/2025/12/12/structured-programming-essential/">структурирована</a> и <a href="https://codemonsters.team/blog/2025/12/15/program-modules/">модульна</a> по построению, а её <a href="https://codemonsters.team/blog/2025/12/30/program-correctness/">правильность — выводима и доказуема</a>, а не «проверена на глаз».</p>
-<p>Мой главный принцип — <strong>рациональная экономия на каждом этапе</strong>. Писать <strong>меньше кода</strong> и <strong>меньше тестов</strong>: ровно столько, сколько нужно, и ни строкой больше. Каждый артефакт нанимается на конкретную работу по JTBD — <a href="https://codemonsters.team/blog/2026/04/07/documentation-as-product-jtbd/">README как продукт</a>, <a href="https://codemonsters.team/blog/2026/04/25/testing-mythology-component-tests/">сколько компонентных тестов нужно сервису — логический вывод</a>, <a href="https://codemonsters.team/blog/2026/05/12/composition-of-correctness/">корректность системы, собранная из корректности сервисов</a>.</p>
-<p>ИИ для меня — не серебряная пуля, а инструмент, который надо применять рационально. Дорогая модель проектирует дисциплину — дешёвая исполняет. Нельзя позволять LLM <strong>умножать безграмотные решения</strong>: задача инженера — чтобы машина усиливала правильное, а не тиражировала мусор.</p>
-<h2 id="now">Над чем работаю сейчас</h2>
-<p>Весь этот опыт и знания я воплощаю в <strong>агентах</strong>.</p>
-<p><strong>Харнес</strong> <a href="https://github.com/codemonstersteam/rationaldev-ai-sdlc-skills-front"><code>rationaldev-ai-sdlc-skills-front</code></a> — фундамент. Подключаемый мультиагентный SDLC-конвейер, где мои практики разложены по ролям-агентам: от бизнес-требования до мержа в прод — один конвейер, а человек принимает решения на гейтах.</p>
-<p>Чтобы такой конвейер работал в полную силу, нужен <strong>контроль качества работы агентов</strong>. Над этим — два инструмента:</p>
-<ul>
-<li><a href="https://github.com/codemonstersteam/pinout"><code>pinout</code></a> — проверяет совместимость сервисов по их OpenAPI/AsyncAPI-спецификациям на pre-merge: контракты сходятся до прода, а не падают в рантайме;</li>
-<li><a href="https://github.com/codemonstersteam/rra"><code>rra</code></a> (Rational Repository Auditor) — объективная CI-метрика дисциплины: отделён ли I/O от бизнес-логики и понятна ли документация по JTBD.</li>
-</ul>
-<details class="info">
-<summary>В чём научность <code>rra</code> — раскрыть</summary>
-<p>RRA не «линтер стиля» и не «покрытие тестами». Он измеряет дисциплину по двум критериям, у каждого — своя научная опора.</p>
-<p><strong>Код — I/O отделён от бизнес-логики (корректность по построению):</strong></p>
-<ul>
-<li>структурное программирование (Вирт, Дейкстра): «программа = дерево модулей», у каждого одна функция;</li>
-<li>«качество достигается проектированием, а не тестированием» (традиция Миллса/Лингера, cleanroom): логика чиста, зависимости — автономные I/O-объекты, возврат <code>Result&lt;T,E&gt;</code>;</li>
-<li>метод: статика по AST и графу импортов (~70–80% бесплатно) → семантика LLM с обязательной цитатой строки → сверка с проектным <code>contracts-graph.md</code>. Моки в юнит-тестах = сигнал протёкших зависимостей.</li>
-</ul>
-<p><strong>Документация — понятность по JTBD (слои L1–L6):</strong></p>
-<ul>
-<li><strong>L1 читаемость</strong> — формулы с 80-летней валидацией: Flesch (1948), Flesch-Kincaid (1975), Gunning Fog, SMOG, Coleman-Liau; российская школа — Микк, Оборнева, Солнышкина (формула ФКМОД);</li>
-<li><strong>L2–L3 ясность</strong> — Cognitive Load Theory (Sweller, 1988) и «эффект смысловых ножниц» Дридзе (1984) → согласованная терминология; инструменты Vale, markdownlint;</li>
-<li><strong>L4–L5 пригодность</strong> — Jobs-to-be-Done: документацию нанимают <a href="https://codemonsters.team/blog/2026/04/07/documentation-as-product-jtbd/">четыре потребителя</a>; статический чеклист + LLM-симуляция ролей. Четыре независимых score, <strong>не усредняем</strong> («документация для всех = ни для кого»).</li>
-</ul>
-<p><strong>Сквозной принцип:</strong> отправная точка — DORA (2022, качественная дока = +25% производительности), но её субъективные шкалы Ликерта RRA заменяет объективной метрикой на каждый PR. LLM подключается рационально: «дешёвая модель применяет, дорогая думает» — ИИ только на верхних слоях и только если нижние (статика, линтеры) пройдены.</p>
-<p>Полностью — в <a href="https://github.com/codemonstersteam/rra/blob/main/CONCEPT.md"><code>rra/CONCEPT.md</code></a> и <a href="https://github.com/codemonstersteam/rra/blob/main/concept-docs-readability.md"><code>concept-docs-readability.md</code></a>.</p>
-</details>
-<p>Вместе это замыкает контур: <strong>агенты пишут — инструменты держат планку</strong>.</p>
+<p>Работал в рекламе, занимался фотографией. Был программистом, тимлидом, техлидом и CTO. Теперь, когда смотрю на продукт, мне интересно сразу всё. Кому он нужен? Что убрать из кадра? И кто будет чинить это в три часа ночи?</p>
+<p>В <strong>Газпромбанке</strong> вместе с командами создал «ГПБ Мобайл» для дистанционного банковского обслуживания и реализовал банковскую часть проекта «Цифровой рубль». Руководил командами, занимался стандартизацией разработки в розничном блоке и созданием DevOps-платформы.</p>
+<p>Там же я организовал <strong>бэкенд-академию</strong>. Одну программу мы сделали для тех, кто хотел работать в ГПБ, другую — для аналитиков и тестировщиков, которые хотели стать бэкенд-разработчиками.</p>
+<h2 id="now">Интересный факт</h2>
+<p>В декабре 2026-го я ушёл в отпуск. Мои ИИ-агенты — нет.</p>
+<p>За две недели я сделал <a href="https://lulu.gallery/">lulu.gallery</a>, чтобы у моего друга-художника была своя онлайн-галерея.</p>
+<p>А для себя сделал <a href="https://kosya.justforfun.engineer/">KOSYA</a>. Апка читает книги вслух на английском. Мой любимый приёмочный тест — выбрать книгу голосом и всю прогулку не доставать телефон из кармана.</p>
+<p><span id="agents"></span></p>
+<p>Агенты уточняют требования, пишут код и проверяют друг друга. За координацию отвечает <strong>Monstro</strong>. За результат — я.</p>
+<p>На своём сервере <strong>llmka</strong> я устраиваю моделям собеседования. Попросил их написать таблицу на React. На двух RTX 3090 Ti модель NemoChonk с 95 млрд параметров выдала 115 токенов в секунду, а Qwen4 — 330. А когда я дал обеим моделям две задачи на Go, сборку и тесты прошли два решения NemoChonk из четырёх. У Qwen4 — ни одного.</p>
 <h2 id="contacts">Контакты</h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>&gt; maxmorev@aicraftsman:~$ whoami
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>Максим Морев · рациональная разработка с ИИ · CodeMonsters.team
-</code></pre></div>
-<ul>
-<li><strong>Telegram</strong> — <a href="https://t.me/codemonsterslogs">t.me/codemonsterslogs</a></li>
-<li><strong>LinkedIn</strong> — <a href="https://www.linkedin.com/in/maximmorev/">in/maximmorev</a></li>
-<li><strong>Email</strong> — <a href="mailto:maxmorev@gmail.com">maxmorev@gmail.com</a></li>
-<li><strong>GitHub</strong> — <a href="https://github.com/codemonstersteam">github.com/codemonstersteam</a></li>
-</ul>
-<p>С чего начать: онлайн-<a href="/codebook/">«Книга кода»</a> и <a href="/blog/">статьи в блоге</a>.</p>
+<p><a href="https://t.me/codemonsterslogs">Telegram</a> · <a href="https://www.linkedin.com/in/maximmorev/">LinkedIn</a> · <a href="https://github.com/codemonstersteam">GitHub</a> · <a href="mailto:maxmorev@gmail.com">maxmorev@gmail.com</a></p>
 
 
 
@@ -684,10 +655,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "toc.integrate", "navigation.top", "search.suggest", "search.highlight", "content.tabs.link", "content.code.annotation", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "toc.integrate", "navigation.top", "search.suggest", "search.highlight", "content.tabs.link", "content.code.annotation", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
